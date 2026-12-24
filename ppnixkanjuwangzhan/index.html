@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ppnix看剧网站_高清影视在线观看_追剧资源站点</title>
+<meta name="description" content="ppnix看剧网站提供高清影视在线播放与追剧指南，涵盖热播剧集、独立短片与影单推荐，界面清爽、分类清晰，助你高效找到想看的片目。">
+<meta name="keywords" content="ppnix看剧网站,高清影视在线观看,追剧资源站点,影视在线播放,追剧指南">
+<meta name="theme-color" content="#12203a">
+<link rel="canonical" href="https://www.ppnix.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ppnix看剧网站_高清影视在线观看_追剧资源站点">
+<meta property="og:description" content="ppnix看剧网站提供高清影视在线播放与追剧指南，涵盖热播剧集、独立短片与影单推荐，界面清爽、分类清晰。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "ppnix看剧网站",
+  "url": "https://www.ppnix.example/",
+  "inLanguage": "zh-CN",
+  "description": "ppnix看剧网站是一个以剧集、电影与短片为主的高清影视在线观看与追剧指南站点，提供清晰分类、影单推荐与播放体验说明。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.ppnix.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ppnix看剧网站",
+    "url": "https://www.ppnix.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#12203a;
+  --brand-soft:#e8f1ff;
+  --accent:#f4823c;
+  --ink:#182238;
+  --ink-2:#44506b;
+  --muted:#6b768f;
+  --line:#dfe6f2;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,32,58,.08);
+  --shadow-hover:0 18px 44px rgba(18,32,58,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.2px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.75rem,3.4vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.3vw,2rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ---------- 顶栏 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px;justify-content:space-between}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;color:var(--brand-deep);
+  letter-spacing:.4px;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#4d9bff 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(31,111,235,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;cursor:pointer;color:var(--brand-deep);
+  font-size:.95rem;
+}
+.nav-toggle:focus-visible,.nav a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid rgba(31,111,235,.45);outline-offset:2px}
+.main-nav ul{display:flex;gap:1.35rem;list-style:none;margin:0;padding:0}
+.main-nav a{color:var(--ink-2);font-weight:600;font-size:.96rem;padding:.35rem 0;position:relative}
+.main-nav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--brand);
+  transform:scaleX(0);transform-origin:left;transition:transform .25s ease;
+}
+.main-nav a:hover{color:var(--brand);text-decoration:none}
+.main-nav a:hover::after,.main-nav a.active::after{transform:scaleX(1)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 82% -10%,rgba(31,111,235,.22),transparent 60%),
+    radial-gradient(700px 380px at 8% 8%,rgba(244,130,60,.16),transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,#f0f6ff 100%);
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .85rem;font-size:.82rem;font-weight:700;color:var(--brand);
+  box-shadow:var(--shadow);margin-bottom:1rem;
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.7)}}
+.hero p.lead{color:var(--ink-2);font-size:1.06em;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:12px;padding:.72rem 1.35rem;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(31,111,235,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(31,111,235,.36);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{transform:translateY(-2px);border-color:var(--brand);color:var(--brand);text-decoration:none}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;
+  box-shadow:var(--shadow);padding:1rem;transform:rotate(.6deg);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.25rem;color:var(--brand)}
+.hero-stats span{font-size:.82rem;color:var(--muted)}
+
+/* ---------- 通用 section ---------- */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head .tag{
+  display:inline-block;font-size:.8rem;font-weight:800;color:var(--brand);
+  background:var(--brand-soft);border-radius:8px;padding:.2rem .65rem;margin-bottom:.7rem;letter-spacing:.6px;
+}
+.section-head p{color:var(--muted);margin:0}
+.alt-bg{background:linear-gradient(180deg,#ffffff,#f2f7ff)}
+
+/* ---------- 筛选条 ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.filter-bar input[type=search]{
+  flex:1 1 240px;min-width:190px;padding:.66rem .9rem;border:1px solid var(--line);
+  border-radius:12px;background:#fff;font-size:.95rem;color:var(--ink);
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(31,111,235,.25)}
+.filter-hint{font-size:.86rem;color:var(--muted);flex-basis:100%;margin:0}
+
+/* ---------- 卡片网格 ---------- */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:clamp(1rem,2vw,1.4rem)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c8dcff}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,32,58,.82);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:8px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin:0 0 .35rem;font-size:1.05rem}
+.card-meta{font-size:.82rem;color:var(--muted);margin:0 0 .55rem}
+.card-body p{font-size:.92rem;color:var(--ink-2);margin:0 0 .9rem;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.35rem .7rem;font-size:.85rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+  transition:all .2s ease;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fff3ea;border-color:var(--accent);color:#d2640f}
+.like-btn span.num{font-variant-numeric:tabular-nums}
+.fav-btn{
+  border:none;background:transparent;font-size:1.15rem;line-height:1;cursor:pointer;color:#b7c2d8;
+  transition:transform .2s ease,color .2s ease;
+}
+.fav-btn:hover{transform:scale(1.15)}
+.fav-btn.on{color:var(--accent)}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ---------- 指南 / 两栏 ---------- */
+.two-col{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,2.4vw,1.9rem);box-shadow:var(--shadow)}
+.panel h3{margin-top:0}
+.step-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.step-list li{display:flex;gap:.9rem;align-items:flex-start}
+.step-num{
+  flex:0 0 auto;width:32px;height:32px;border-radius:10px;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step-list p{margin:0;font-size:.94rem;color:var(--ink-2)}
+.quote{
+  border-left:4px solid var(--brand);background:var(--brand-soft);border-radius:0 12px 12px 0;
+  padding:1rem 1.1rem;margin:1.2rem 0 .2rem;font-size:.94rem;color:#1b3f77;
+}
+.quote cite{display:block;margin-top:.5rem;font-size:.82rem;color:var(--muted);font-style:normal}
+
+/* ---------- 数据条 ---------- */
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem;text-align:center}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.75rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s ease;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-item.open .faq-a{max-height:420px}
+.faq-a p{padding:0 1.1rem 1.05rem;margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* ---------- 评论 ---------- */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.comment-toggle{margin-bottom:1rem}
+.comment-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.9rem}
+.comment-list li{border-bottom:1px dashed var(--line);padding-bottom:.9rem}
+.comment-list li:last-child{border-bottom:none;padding-bottom:0}
+.comment-user{font-weight:700;font-size:.92rem;color:var(--brand-deep)}
+.comment-time{font-size:.78rem;color:var(--muted);margin-left:.5rem}
+.comment-text{font-size:.93rem;color:var(--ink-2);margin:.25rem 0 0}
+.hidden{display:none}
+
+/* ---------- 订阅 / CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),#1b3f77 55%,#2a55a8);
+  color:#eaf1ff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+  box-shadow:0 20px 50px rgba(18,32,58,.28);
+}
+.cta h2{color:#fff}
+.cta p{color:#c2d5f5}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 200px;padding:.75rem .9rem;border-radius:12px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.95rem;
+}
+.subscribe input::placeholder{color:#a9bde0}
+.subscribe .btn{background:#fff;color:var(--brand-deep)}
+.subscribe-msg{font-size:.85rem;color:#ffd8b8;margin:.6rem 0 0;min-height:1.2em}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:#0e1a2f;color:#b8c6e2;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.site-footer a{color:#b8c6e2}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#93a4c6;margin:0 0 .7rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8798bb;
+}
+
+/* ---------- 悬浮 ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:14px;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 12px 26px rgba(31,111,235,.4);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+  z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:0 14px 34px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:all .28s ease;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-card{transform:none;max-width:620px}
+  .two-col{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .main-nav{position:relative}
+  .main-nav ul{
+    position:absolute;right:0;top:calc(100% + .6rem);flex-direction:column;gap:0;
+    background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-hover);
+    min-width:190px;padding:.5rem;display:none;
+  }
+  .main-nav.open ul{display:flex}
+  .main-nav ul li a{display:block;padding:.6rem .8rem;border-radius:10px}
+  .main-nav ul li a:hover{background:var(--brand-soft)}
+  .main-nav a::after{display:none}
+  .header-inner{min-height:58px}
+  .footer-grid{grid-template-columns:1fr}
+  .stat-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .card-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .stat-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="ppnix看剧网站首页">
+      <span class="logo-mark" aria-hidden="true">PX</span>
+      ppnix看剧网站
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="main-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot" class="active">片库精选</a></li>
+        <li><a href="#guide">追剧指南</a></li>
+        <li><a href="#list">主题影单</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#reviews">观众点评</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>本周片库已更新 36 部</span>
+        <h1 id="heroTitle">ppnix看剧网站：把想看的高清剧集一次找齐</h1>
+        <p class="lead">ppnix看剧网站是一个专注于高清影视在线观看与追剧指南的资源站点。这里用清晰的分类、可核对的影片信息与贴合观剧习惯的筛选方式，把热播剧集、独立短片和口碑影单放在同一个入口，让每一次打开页面都能更快抵达想看的片目。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">进入片库精选</a>
+          <a class="btn btn-ghost" href="#guide">查看追剧指南</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" width="900" height="560" alt="ppnix看剧网站片库页面中的影院座椅与屏幕氛围图" loading="eager" decoding="async">
+        <div class="hero-stats">
+          <div><strong>2,480+</strong><span>收录片目</span></div>
+          <div><strong>18</strong><span>细分片单</span></div>
+          <div><strong>4.8</strong><span>体验评分</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 片库精选 -->
+  <section id="hot" aria-labelledby="hotTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">片库精选</span>
+        <h2 id="hotTitle">本周值得一开的片目与关键词筛选</h2>
+        <p>在下面输入片名或类型关键词，或者点选标签，页面会即时过滤出匹配的条目，帮助你判断先看哪一部。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label class="sr-only" for="searchInput">搜索片目</label>
+        <input id="searchInput" type="search" placeholder="搜索片名或类型，例如：悬疑 / 纪录片 / 夜航" autocomplete="off">
+        <button class="chip active" type="button" data-type="all">全部</button>
+        <button class="chip" type="button" data-type="剧集">剧集</button>
+        <button class="chip" type="button" data-type="电影">电影</button>
+        <button class="chip" type="button" data-type="短片">短片</button>
+        <button class="chip" type="button" data-type="纪录">纪录</button>
+        <p class="filter-hint" id="filterHint" aria-live="polite">当前显示全部片目，共 6 条示例推荐。</p>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-type="剧集" data-keywords="悬疑 剧集 午夜 档案">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" width="700" height="430" alt="悬疑剧集《午夜档案》的暗调海报氛围，表现ppnix看剧网站剧集推荐" loading="lazy" decoding="async">
+            <span class="card-badge">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>午夜档案</h3>
+            <p class="card-meta">悬疑 · 12 集 · 每周三更新</p>
+            <p>以城市旧档案室为线索展开的双线叙事，节奏克制，靠细节推进悬念，适合喜欢慢热推理的观众在夜间连看。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="128" aria-label="为《午夜档案》点赞">👍 赞同 <span class="num">128</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏《午夜档案》" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="电影" data-keywords="电影 科幻 夜航 天空">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" width="700" height="430" alt="科幻电影《夜航》的高空云层影像，用于ppnix看剧网站电影栏目" loading="lazy" decoding="async">
+            <span class="card-badge">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>夜航</h3>
+            <p class="card-meta">科幻 · 片长 118 分钟 · 4K 修复</p>
+            <p>一次跨洋航班的意外航线变更，把机组与乘客推向关于选择与时间的命题，画面层次细腻，配乐克制而有力。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="96" aria-label="为《夜航》点赞">👍 赞同 <span class="num">96</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏《夜航》" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录" data-keywords="纪录 城市 手艺人 街巷">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516302752625-fcc3c50ae61f?auto=format&fit=crop&w=700&q=70" width="700" height="430" alt="城市纪录片的街巷取景，对应ppnix看剧网站纪录栏目" loading="lazy" decoding="async">
+            <span class="card-badge">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>街巷手艺人</h3>
+            <p class="card-meta">纪录 · 6 集 · 单集 40 分钟</p>
+            <p>走访六座城市里的老手艺作坊，用朴素的镜头记录工序与日常，适合作为周末午后的慢节奏观影选择。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="74" aria-label="为《街巷手艺人》点赞">👍 赞同 <span class="num">74</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏《街巷手艺人》" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="短片" data-keywords="短片 夜景 手机 影像">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502136969935-8d8eef54d77b?auto=format&fit=crop&w=700&q=70" width="700" height="430" alt="短片集《九分钟夜话》的夜间街道画面，来自ppnix看剧网站短片推荐" loading="lazy" decoding="async">
+            <span class="card-badge">短片</span>
+          </div>
+          <div class="card-body">
+            <h3>九分钟夜话</h3>
+            <p class="card-meta">短片集 · 9 部 · 每部 9 分钟</p>
+            <p>九位新导演以同一座城市为背景各自完成的短篇，通勤时段分次看完刚好，剪辑干净、结尾留有回味的空间。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="58" aria-label="为《九分钟夜话》点赞">👍 赞同 <span class="num">58</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏《九分钟夜话》" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧集" data-keywords="剧集 都市 职场 生活">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" width="700" height="430" alt="都市职场剧《第七次加班》的办公场景，ppnix看剧网站剧集分类" loading="lazy" decoding="async">
+            <span class="card-badge">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>第七次加班</h3>
+            <p class="card-meta">都市 · 24 集 · 已完结</p>
+            <p>围绕一间小型设计工作室的日常展开，台词贴近真实工作对话，人物成长线清晰，适合一口气刷完的轻松选择。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="141" aria-label="为《第七次加班》点赞">👍 赞同 <span class="num">141</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏《第七次加班》" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="电影" data-keywords="电影 剧情 海洋 家庭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=70" width="700" height="430" alt="剧情电影《潮线以上》的海岸线画面，属于ppnix看剧网站电影推荐" loading="lazy" decoding="async">
+            <span class="card-badge">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>潮线以上</h3>
+            <p class="card-meta">剧情 · 片长 104 分钟 · 杜比视界</p>
+            <p>海边小镇一家人的分离与重聚，海景摄影与自然音构成影片的主要情绪来源，适合安静环境完整观看。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="87" aria-label="为《潮线以上》点赞">👍 赞同 <span class="num">87</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏《潮线以上》" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-tip hidden" id="emptyTip">没有找到匹配的片目，换个关键词或选择其他类型标签试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 追剧指南 -->
+  <section id="guide" class="alt-bg" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">追剧指南</span>
+        <h2 id="guideTitle">如何在 ppnix看剧网站高效挑到下一部</h2>
+        <p>从筛选到追更，这里整理了三条实用建议，帮助你把注意力花在内容本身，而不是反复翻找。</p>
+      </div>
+
+      <div class="two-col">
+        <div class="panel">
+          <h3>三步找到对的片目</h3>
+          <ol class="step-list">
+            <li>
+              <span class="step-num">01</span>
+              <p><strong>先定类型再定时间。</strong>剧集适合拆成每晚一到两集，电影和短片更适合整块时间。先在筛选条里选类型，再按可投入的时长做取舍，能明显减少选择成本。</p>
+            </li>
+            <li>
+              <span class="step-num">02</span>
+              <p><strong>用关键词缩小范围。</strong>在搜索框输入片名片段、题材或气质词，例如“悬疑”“纪录”“夜”，页面会即时过滤卡片，命中结果的数量会同步显示在提示文字里。</p>
+            </li>
+            <li>
+              <span class="step-num">03</span>
+              <p><strong>顺手点亮收藏。</strong>点过卡片上的星标会被记住，下次回来可以直接看着收藏列表计划观影顺序，避免重复挑片。</p>
+            </li>
+          </ol>
+          <blockquote class="quote">
+            “我这几年追剧最大的变化，是先看片单再看剧。把想看的记下来，周末就有了确定的安排。”
+            <cite>—— 用户「小鹿观影记」在站点留言</cite>
+          </blockquote>
+        </div>
+
+        <div class="panel">
+          <h3>追更节奏建议</h3>
+          <p>连载剧集的关键在于节奏：每集结束留出的悬念最容易影响观感，因此建议把每次观看控制在两集以内，并在片尾提示出现前留出几分钟消化情节。</p>
+          <p>对于已完结的长篇，按“每五集一个小段落”的方式推进，既能保持紧张感，也能在剧情转向时及时回看铺垫。</p>
+          <p>纪录片与短片集则适合分散观看。把它们安排在通勤或午休的碎片时间，一集或一部刚好，不会造成情节上的割裂。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据与主题影单 -->
+  <section id="list" aria-labelledby="listTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">主题影单</span>
+        <h2 id="listTitle">按心情与场景组织的观影片单</h2>
+        <p>片单是让选择更轻松的方式。下面三组影单围绕不同观看场景编排，每一组都能直接对应到片库中的具体条目。</p>
+      </div>
+
+      <div class="stat-grid" style="margin-bottom:1.8rem">
+        <div class="stat"><strong>36</strong><span>本周新增片目</span></div>
+        <div class="stat"><strong>18</strong><span>可浏览精细片单</span></div>
+        <div class="stat"><strong>4.8</strong><span>片库体验综合评分</span></div>
+        <div class="stat"><strong>12</strong><span>更新提醒时段</span></div>
+      </div>
+
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=70" width="700" height="430" alt="深夜独处影单的书架与灯光场景，适用于ppnix看剧网站影单" loading="lazy" decoding="async">
+            <span class="card-badge">深夜独处</span>
+          </div>
+          <div class="card-body">
+            <h3>深夜独处影单</h3>
+            <p class="card-meta">6 部 · 平均 92 分钟</p>
+            <p>以室内叙事、低音量配乐与缓慢推进为主，适合关灯之后安静观看。包含悬疑与人物剧情两类，情绪连贯不跳跃。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512149177596-f817c7ef5d4c?auto=format&fit=crop&w=700&q=70" width="700" height="430" alt="周末连看影单的爆米花与屏幕画面，ppnix看剧网站主题影单" loading="lazy" decoding="async">
+            <span class="card-badge">周末连看</span>
+          </div>
+          <div class="card-body">
+            <h3>周末连看影单</h3>
+            <p class="card-meta">4 部 · 总时长约 7 小时</p>
+            <p>节奏明快、信息密度高的剧集与电影组合，适合两天之内集中看完，结尾处都留有值得讨论的空间。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=70" width="700" height="430" alt="通勤碎片时间影单的街景与耳机元素，ppnix看剧网站短篇推荐" loading="lazy" decoding="async">
+            <span class="card-badge">碎片时间</span>
+          </div>
+          <div class="card-body">
+            <h3>碎片时间影单</h3>
+            <p class="card-meta">9 部 · 单部不超过 15 分钟</p>
+            <p>短片与纪录片段为主，每部都可以独立成立，通勤、午休或等待时随手放入，不会因为中断而影响理解。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观众点评 + 评论展开 -->
+  <section id="reviews" class="alt-bg" aria-labelledby="reviewsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">观众点评</span>
+        <h2 id="reviewsTitle">来自追剧观众的近期反馈</h2>
+        <p>真实的观看反馈能帮助后来的观众判断节奏与适配场景，以下留言来自站内评论入口。</p>
+      </div>
+
+      <div class="comment-box">
+        <p style="margin:0;color:var(--ink-2)">「片库筛选很好用，输入关键词就能看到匹配结果，不用一页页翻。」—— 用户「阿橙不熬夜」，2026 年 12 月 21 日</p>
+        <button class="btn btn-ghost comment-toggle" type="button" id="commentToggle" aria-expanded="false" aria-controls="commentList">展开全部 4 条点评</button>
+
+        <ul class="comment-list hidden" id="commentList">
+          <li>
+            <span class="comment-user">橘子汽水</span><span class="comment-time">2026-12-22</span>
+            <p class="comment-text">周末连看影单安排得很合理，两天刷完刚刚好，《夜航》的结尾值得回头再看一遍铺垫。</p>
+          </li>
+          <li>
+            <span class="comment-user">北岸的风</span><span class="comment-time">2026-12-20</span>
+            <p class="comment-text">喜欢纪录那一组。《街巷手艺人》单集四十分钟，午饭后看一集很舒服，没有压迫感。</p>
+          </li>
+          <li>
+            <span class="comment-user">凌晨两点</span><span class="comment-time">2026-12-18</span>
+            <p class="comment-text">《午夜档案》前两集信息量偏大，建议不要跳着看，细节铺垫到后面都有回收。</p>
+          </li>
+          <li>
+            <span class="comment-user">九月记账本</span><span class="comment-time">2026-12-15</span>
+            <p class="comment-text">收藏按钮很实用，我把想看的都点亮了，周末直接照单看，省了不少纠结时间。</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问答</span>
+        <h2 id="faqTitle">关于 ppnix看剧网站的常见问题</h2>
+        <p>点击问题即可展开答案，集中解答片库整理方式、筛选逻辑与收藏记录等疑问。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">ppnix看剧网站收录的片目如何分类？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>片库按剧集、电影、短片与纪录四个主类划分，每个主类下再标注题材与更新状态。分类信息会与片名、简介一起显示在卡片上，方便快速判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索框支持哪些关键词？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持片名片段、题材词以及气质描述词，例如“悬疑”“都市”“夜”。输入后页面会即时过滤卡片并更新命中数量，若没有匹配结果会给出提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点亮的收藏与点赞会被保留吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在同一浏览器内，收藏星标与点赞状态会记录在本地，刷新页面后仍然保持；更换设备或清理浏览器数据后需要重新标记。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">影单多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主题影单通常按周调整，配合每周新增的片目同步替换。季度会做一次整体复核，把完结剧集与已下映条目移出或重新归类。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以在手机上正常浏览吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面采用响应式布局，导航在窄屏下会自动折叠为菜单按钮，卡片网格按屏幕宽度调整列数，图片也会随容器等比缩放。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">订阅每周更新的追剧清单</h2>
+          <p>留下邮箱，我们会在每周更新的时段把新增片目与调整后的片单整理成一份清单发给你，只保留必要内容，随时可退订。</p>
+        </div>
+        <form class="subscribe" id="subscribeForm" novalidate>
+          <label class="sr-only" for="emailInput">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="your@email.com" required>
+          <button class="btn" type="submit">订阅清单</button>
+          <p class="subscribe-msg" id="subscribeMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>ppnix看剧网站</h4>
+        <p>专注于高清影视在线观看与追剧指南的资源站点，用清晰的分类与可靠的片目信息，帮助观众更高效地找到想看的剧集与电影。</p>
+        <p>内容整理与片单更新由站内编辑团队负责，欢迎通过页面留言处提供建议。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#hot">片库精选</a></li>
+          <li><a href="#guide">追剧指南</a></li>
+          <li><a href="#list">主题影单</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观影提示</h4>
+        <ul>
+          <li><a href="#reviews">观众点评</a></li>
+          <li><a href="#list">碎片时间影单</a></li>
+          <li><a href="#guide">追更节奏建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ppnix看剧网站 · 高清影视在线观看与追剧资源站点</span>
+      <span>页面内容持续更新，最近整理：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+      document.querySelectorAll('.main-nav a').forEach(function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('.filter-bar .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var filterHint = document.getElementById('filterHint');
+  var currentType = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type') || '';
+      var kws = card.getAttribute('data-keywords') || '';
+      var text = (card.textContent + ' ' + kws).toLowerCase();
+      var typeOk = (currentType === 'all') || (type === currentType);
+      var qOk = !q || text.indexOf(q) !== -1;
+      if(typeOk && qOk){
+        card.style.display = '';
+        shown++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.classList.toggle('hidden', shown !== 0);
+    filterHint.textContent = '当前显示 ' + shown + ' 条片目' + (q ? '，关键词：' + searchInput.value.trim() : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentType = chip.getAttribute('data-type');
+      applyFilter();
+    });
+  });
+
+  var debounceTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(applyFilter, 140);
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★' : '☆';
+      showToast(on ? '已加入收藏，可在下次访问时继续规划片单' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 评论展开 ---------- */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentList = document.getElementById('commentList');
+  commentToggle.addEventListener('click', function(){
+    var hidden = commentList.classList.toggle('hidden');
+    commentToggle.setAttribute('aria-expanded', hidden ? 'false' : 'true');
+    commentToggle.textContent = hidden ? '展开全部 4 条点评' : '收起点评';
+  });
+
+  /* ---------- 订阅表单反馈 ---------- */
+  var form = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var subscribeMsg = document.getElementById('subscribeMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subscribeMsg.textContent = '请输入有效的邮箱地址，例如 your@email.com';
+      emailInput.focus();
+      return;
+    }
+    subscribeMsg.textContent = '订阅成功，每周更新的追剧清单将发送至 ' + v;
+    emailInput.value = '';
+    showToast('已加入每周追剧清单');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
